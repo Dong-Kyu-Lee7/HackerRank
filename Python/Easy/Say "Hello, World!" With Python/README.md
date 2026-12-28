@@ -6,8 +6,3 @@
 
 ## Problem
 Print `Hello, World!` to `stdout`. No input is required for this challenge.
-
-## Solution
-```python
-print("Hello, World!")
-```
