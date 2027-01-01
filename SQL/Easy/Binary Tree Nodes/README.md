@@ -30,7 +30,7 @@ Write a query to find the node type of Binary Tree ordered by the value of the n
 9 Leaf
 ```
 
-###Explanation
+### Explanation
 
 The Binary Tree below illustrates the sample:
 
